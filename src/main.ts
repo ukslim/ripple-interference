@@ -188,7 +188,6 @@ const hueSlider = {
 const canvas = document.querySelector<HTMLCanvasElement>("#display")!;
 
 // Make canvas responsive but maintain aspect ratio
-const aspectRatio = CANVAS_HEIGHT / CANVAS_WIDTH;
 canvas.style.width = "100%";
 canvas.style.height = "auto";
 canvas.style.maxWidth = `${CANVAS_WIDTH}px`;
